@@ -121,6 +121,8 @@ export default {
 		type: 'sprites',
 		src: new URL('../../assets/sprites/reelsFrame/reels_frame.json', import.meta.url).href,
 	},
+bgPortrait: { type: 'sprite', src: new URL('../../assets/sprites/bg/portrait.png', import.meta.url).href },
+bgWide: { type: 'sprite', src: new URL('../../assets/sprites/bg/wide.png', import.meta.url).href },
 	payFrame: {
 		type: 'sprite',
 		src: new URL('../../assets/sprites/payFrame/payFrame.png', import.meta.url).href,
