@@ -57,13 +57,14 @@
 		-->
 		<Sound />
 
-		<MainContainer>
-			<BoardFrame />
-		</MainContainer>
 
 		<MainContainer>
 			<Board />
 			<Anticipations />
+		</MainContainer>
+
+		<MainContainer>
+			<BoardFrame />
 		</MainContainer>
 
 		<UI>
