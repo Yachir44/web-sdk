@@ -125,8 +125,8 @@ export const HIGH_SYMBOLS = ['H1', 'H2', 'H3', 'H4', 'H5'];
 
 export const INITIAL_SYMBOL_STATE: SymbolState = 'static';
 
-const HIGH_SYMBOL_SIZE = 0.9;
-const LOW_SYMBOL_SIZE = 0.9;
+const HIGH_SYMBOL_SIZE = 0.85;
+const LOW_SYMBOL_SIZE = 0.85;
 const SPECIAL_SYMBOL_SIZE = 1;
 
 const SPIN_OPTIONS_SHARED = {
@@ -184,7 +184,7 @@ assetKey: 'l5.webp',
 sizeRatios: { width: 1, height: 1 },
 };
 
-const sStatic = { type: 'sprite', assetKey: 's.png', sizeRatios: { width: 1.243, height: 1.243 } };
+const sStatic = { type: 'sprite', assetKey: 's.png', sizeRatios: { width: 1.0, height: 1.0 } };
 const wStatic = { type: 'sprite', assetKey: 'w.png', sizeRatios: { width: 1.12, height: 1.12 } };
 
 const wSizeRatios = { width: 1.5 * 0.9, height: SPECIAL_SYMBOL_SIZE * 1.15 };
