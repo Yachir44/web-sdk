@@ -4,7 +4,7 @@
 	import { EnablePixiExtension } from 'components-pixi';
 	import { EnableHotkey } from 'components-shared';
 	import { MainContainer } from 'components-layout';
-	import { App, Text, REM } from 'pixi-svelte';
+	import { App, Rectangle, Text, REM } from 'pixi-svelte';
 	import { stateModal } from 'state-shared';
 
 	import { UI, UiGameName } from 'components-ui-pixi';
@@ -58,13 +58,10 @@
 		<Sound />
 
 
+<MainContainer><BoardFrame /></MainContainer>
 		<MainContainer>
 			<Board />
 			<Anticipations />
-		</MainContainer>
-
-		<MainContainer>
-			<BoardFrame />
 		</MainContainer>
 
 		<UI>
