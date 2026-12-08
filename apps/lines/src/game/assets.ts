@@ -122,8 +122,9 @@ export default {
 		src: new URL('../../assets/sprites/reelsFrame/reels_frame.json', import.meta.url).href,
 	},
 bgFrame: { type: 'sprite', src: new URL('../../assets/sprites/reelsFrame/star_frame.png', import.meta.url).href },
-bgPortrait: { type: 'sprite', src: new URL('../../assets/sprites/bg/portrait.png', import.meta.url).href },
-bgWide: { type: 'sprite', src: new URL('../../assets/sprites/bg/wide.png', import.meta.url).href },
+bgPortrait: { type: 'sprite', src: new URL('../../assets/sprites/bg/portrait.png', import.meta.url).href, preload: true },
+bgWide: { type: 'sprite', src: new URL('../../assets/sprites/bg/wide.png', import.meta.url).href, preload: true },
+bgLogo: { type: 'sprite', src: new URL('../../assets/sprites/bg/logo.png', import.meta.url).href, preload: true },
 	payFrame: {
 		type: 'sprite',
 		src: new URL('../../assets/sprites/payFrame/payFrame.png', import.meta.url).href,
