@@ -53,7 +53,7 @@ export type SoundEffectName =
 	| 'tumble_win_1'
 	| 'tumble_win_2'
 	| 'tumble_win_3'
-	| 'tumble_win_4';
+	| 'tumble_win_4' | 'sfx_bonus_start' | 'sfx_total_win' | 'sfx_big_win';
 
 export type SoundName = MusicName | SoundEffectName;
 
