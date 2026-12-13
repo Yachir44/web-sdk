@@ -30,7 +30,7 @@
 		<UiSprite
 			{...center}
 			anchor={0.5}
-			width={buttonProps.sizes.width}
+			width={buttonProps.sizes.width} alpha={0}
 			height={buttonProps.sizes.height}
 			backgroundColor={variant === 'dark' ? 0x000000 : 0xffffff}
 			{...buttonProps.disabled

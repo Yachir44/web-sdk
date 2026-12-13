@@ -50,7 +50,7 @@
 		})}
 
 		<UiSprite
-			key="buyBonus"
+			key="buyBonus" alpha={0}
 			{...center}
 			anchor={0.5}
 			width={sizes.width}

@@ -21,7 +21,7 @@
 			{#snippet children({ center, hovered })}
 				<Container {...center}>
 					<UiSprite
-						key="bet"
+						key="bet" alpha={0}
 						width={sizes.width}
 						height={sizes.height}
 						anchor={0.5}
