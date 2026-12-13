@@ -1,0 +1,1 @@
+<Rectangle borderRadius={50} fill={0x120a24} {...props} />
