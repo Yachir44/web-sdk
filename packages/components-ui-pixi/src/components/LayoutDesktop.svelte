@@ -32,15 +32,15 @@
 			},
 		})}
 	>
-		<Container y={DESKTOP_BASE_SIZE * 0.5 - 160} x={900 - 500} scale={0.8}>
+<Rectangle x={900 - 520} y={DESKTOP_BASE_SIZE * 0.5 - 55} width={1000} height={110} backgroundColor={0x0b0618} alpha={0.9} />
+		<Container y={DESKTOP_BASE_SIZE * 0.5 + 0} x={900 - 500} scale={0.8}>
 			{@render props.amountBalance({ stacked: true })}
 		</Container>
 
-		<Container y={DESKTOP_BASE_SIZE * 0.5 - 160} x={900} scale={0.8}>
+		<Container y={DESKTOP_BASE_SIZE * 0.5 + 0} x={900} scale={0.8}>
 			{@render props.amountWin({ stacked: true })}
 		</Container>
-
-		<Container y={DESKTOP_BASE_SIZE * 0.5 - 160} x={900 + 500} scale={0.8}>
+<Container y={DESKTOP_BASE_SIZE * 0.5 - 40} x={1230} scale={0.8}>
 			{@render props.amountBet({ stacked: true })}
 		</Container>
 
@@ -56,7 +56,7 @@
 			{@render props.buttonAutoSpin({ anchor: 0.5 })}
 		</Container>
 
-		<Container y={DESKTOP_BASE_SIZE * 0.5} x={160 + 150 * 5} scale={0.8}>
+<Container y={DESKTOP_BASE_SIZE * 0.5} x={1380} scale={1.2}>
 			{@render props.buttonBet({ anchor: 0.5 })}
 		</Container>
 
