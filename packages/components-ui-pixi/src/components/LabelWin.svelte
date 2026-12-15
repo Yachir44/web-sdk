@@ -20,5 +20,6 @@
 		winBookEventAmountTween.set(stateBet.winBookEventAmount);
 	});
 </script>
-
+{#if stateBet.winBookEventAmount > 0}
 <UiLabel {label} {value} stacked={props.stacked} />
+{/if}

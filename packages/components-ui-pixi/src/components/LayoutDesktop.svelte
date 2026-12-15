@@ -33,18 +33,19 @@
 		})}
 	>
 <Rectangle x={900 - 520} y={DESKTOP_BASE_SIZE * 0.5 - 55} width={1000} height={110} backgroundColor={0x0b0618} alpha={0.9} />
-		<Container y={DESKTOP_BASE_SIZE * 0.5 + 0} x={900 - 500} scale={0.8}>
+<Rectangle x={1510 - 40} y={DESKTOP_BASE_SIZE * 0.5 - 55} width={80} height={110} backgroundColor={0x0b0618} alpha={0.9} />
+<Container y={DESKTOP_BASE_SIZE * 0.5 - 40} x={620} scale={0.8}>
 			{@render props.amountBalance({ stacked: true })}
 		</Container>
 
-		<Container y={DESKTOP_BASE_SIZE * 0.5 + 0} x={900} scale={0.8}>
+<Container y={DESKTOP_BASE_SIZE * 0.5 - 40} x={900} scale={0.8}>
 			{@render props.amountWin({ stacked: true })}
 		</Container>
 <Container y={DESKTOP_BASE_SIZE * 0.5 - 40} x={1230} scale={0.8}>
 			{@render props.amountBet({ stacked: true })}
 		</Container>
 
-		<Container y={DESKTOP_BASE_SIZE * 0.5} x={220} scale={0.8}>
+<Container y={DESKTOP_BASE_SIZE * 0.5 - 5} x={435} scale={0.8}>
 			{@render props.buttonMenu({ anchor: 0.5 })}
 		</Container>
 
@@ -64,11 +65,11 @@
 			{@render props.buttonTurbo({ anchor: 0.5 })}
 		</Container>
 
-		<Container y={DESKTOP_BASE_SIZE * 0.5} x={1440} scale={0.8}>
+<Container y={DESKTOP_BASE_SIZE * 0.5 + 28} x={1510} scale={0.8}>
 			{@render props.buttonDecrease({ anchor: 0.5 })}
 		</Container>
 
-		<Container y={DESKTOP_BASE_SIZE * 0.5} x={1440 + 150} scale={0.8}>
+<Container y={DESKTOP_BASE_SIZE * 0.5 - 28} x={1510} scale={0.8}>
 			{@render props.buttonIncrease({ anchor: 0.5 })}
 		</Container>
 	</Container>
