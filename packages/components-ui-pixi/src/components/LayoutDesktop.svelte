@@ -34,6 +34,7 @@
 	>
 <Rectangle x={900 - 520} y={DESKTOP_BASE_SIZE * 0.5 - 55} width={1000} height={110} backgroundColor={0x0b0618} alpha={0.9} />
 <Rectangle x={1510 - 40} y={DESKTOP_BASE_SIZE * 0.5 - 55} width={80} height={110} backgroundColor={0x0b0618} alpha={0.9} />
+<Container x={1430} y={DESKTOP_BASE_SIZE * 0.5 - 75} rotation={0.5}><Rectangle anchor={0.5} width={70} height={140} borderRadius={35} backgroundColor={0x0b0618} backgroundAlpha={0.9} /></Container>
 <Container y={DESKTOP_BASE_SIZE * 0.5 - 40} x={620} scale={0.8}>
 			{@render props.amountBalance({ stacked: true })}
 		</Container>
@@ -52,8 +53,7 @@
 		<Container y={DESKTOP_BASE_SIZE * 0.5} x={220 + 150} scale={0.8}>
 			{@render props.buttonBuyBonus({ anchor: 0.5 })}
 		</Container>
-
-		<Container y={DESKTOP_BASE_SIZE * 0.5} x={160 + 150 * 4} scale={0.8}>
+<Container y={DESKTOP_BASE_SIZE * 0.5 - 110} x={1449} scale={0.55}>
 			{@render props.buttonAutoSpin({ anchor: 0.5 })}
 		</Container>
 
