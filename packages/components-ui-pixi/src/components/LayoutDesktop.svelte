@@ -2,7 +2,7 @@
 	import { stateUi } from 'state-shared';
 	import { BLACK } from 'constants-shared/colors';
 	import { MainContainer } from 'components-layout';
-	import { Container, Rectangle, anchorToPivot } from 'pixi-svelte';
+import { Container, Rectangle, Graphics, anchorToPivot } from "pixi-svelte";
 
 	import { DESKTOP_BASE_SIZE, DESKTOP_BACKGROUND_WIDTH_LIST } from '../constants';
 	import { getContext } from '../context';
@@ -92,8 +92,10 @@
 	<MainContainer standard alignVertical="bottom">
 		<Container
 			x={298}
-			y={context.stateLayoutDerived.mainLayoutStandard().height - DESKTOP_BASE_SIZE - 10}
+y={context.stateLayoutDerived.mainLayoutStandard().height - DESKTOP_BASE_SIZE - 150}
 		>
+<Rectangle x={60} y={-450} width={300} height={560} borderRadius={20} backgroundColor={0x0b0618} backgroundAlpha={0.95} />
+<Graphics draw={(g) => { g.poly([190, 110, 230, 110, 210, 140]).fill({ color: 0x0b0618, alpha: 0.95 }); }} />
 			<Container scale={0.8} y={DESKTOP_BASE_SIZE * 0.5 - 150 - 170 * 3}>
 				{@render props.buttonPayTable({ anchor: 0.5 })}
 			</Container>
