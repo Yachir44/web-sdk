@@ -61,9 +61,6 @@ import { Container, Rectangle, Graphics, anchorToPivot } from "pixi-svelte";
 			{@render props.buttonBet({ anchor: 0.5 })}
 		</Container>
 
-		<Container y={DESKTOP_BASE_SIZE * 0.5} x={160 + 150 * 6} scale={0.8}>
-			{@render props.buttonTurbo({ anchor: 0.5 })}
-		</Container>
 
 <Container y={DESKTOP_BASE_SIZE * 0.5 + 28} x={1510} scale={0.8}>
 			{@render props.buttonDecrease({ anchor: 0.5 })}
@@ -91,28 +88,29 @@ import { Container, Rectangle, Graphics, anchorToPivot } from "pixi-svelte";
 
 	<MainContainer standard alignVertical="bottom">
 		<Container
-			x={298}
+x={500}
 y={context.stateLayoutDerived.mainLayoutStandard().height - DESKTOP_BASE_SIZE - 150}
 		>
-<Rectangle x={60} y={-450} width={300} height={560} borderRadius={20} backgroundColor={0x0b0618} backgroundAlpha={0.95} />
-<Graphics draw={(g) => { g.poly([190, 110, 230, 110, 210, 140]).fill({ color: 0x0b0618, alpha: 0.95 }); }} />
-			<Container scale={0.8} y={DESKTOP_BASE_SIZE * 0.5 - 150 - 170 * 3}>
+<Rectangle x={-142} y={-470} width={300} height={560} borderRadius={20} backgroundColor={0x0b0618} backgroundAlpha={0.95} />
+<Graphics draw={(g) => { g.poly([-12, 90, 28, 90, 8, 120]).fill({ color: 0x0b0618, alpha: 0.95 }); }} />
+<Container scale={0.8} y={DESKTOP_BASE_SIZE * 0.5 - 130 - 90 * 4}>{@render props.buttonTurbo({ anchor: 0.5 })}</Container>
+<Container scale={0.8} y={DESKTOP_BASE_SIZE * 0.5 - 130 - 90 * 3}>
 				{@render props.buttonPayTable({ anchor: 0.5 })}
 			</Container>
 
-			<Container scale={0.8} y={DESKTOP_BASE_SIZE * 0.5 - 150 - 170 * 2}>
+<Container scale={0.8} y={DESKTOP_BASE_SIZE * 0.5 - 130 - 90 * 2}>
 				{@render props.buttonGameRules({ anchor: 0.5 })}
 			</Container>
 
-			<Container scale={0.8} y={DESKTOP_BASE_SIZE * 0.5 - 150 - 170 * 1}>
+<Container scale={0.8} y={DESKTOP_BASE_SIZE * 0.5 - 130 - 90 * 1}>
 				{@render props.buttonSettings({ anchor: 0.5 })}
 			</Container>
 
-			<Container scale={0.8} y={DESKTOP_BASE_SIZE * 0.5 - 150}>
+<Container scale={0.8} y={DESKTOP_BASE_SIZE * 0.5 - 130}>
 				{@render props.buttonSoundSwitch({ anchor: 0.5 })}
 			</Container>
 
-			<Container scale={0.8} y={DESKTOP_BASE_SIZE * 0.5}>
+<Container scale={0.8} y={DESKTOP_BASE_SIZE * 0.5 - 40}>
 				{@render props.buttonMenuClose({ anchor: 0.5 })}
 			</Container>
 		</Container>
