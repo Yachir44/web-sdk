@@ -71,3 +71,4 @@ zIndex={10}
 	width={context.stateGameDerived.boardLayout().width * SPRITE_SCALE.width}
 	height={context.stateGameDerived.boardLayout().width * SPRITE_SCALE.height}
 />
+<Sprite key="bgLogo" anchor={0.5} zIndex={11} x={context.stateGameDerived.boardLayout().x * POSITION_ADJUSTMENT + context.stateGameDerived.boardLayout().width * 0.88} y={context.stateGameDerived.boardLayout().y * POSITION_ADJUSTMENT - context.stateGameDerived.boardLayout().width * 0.42} width={context.stateGameDerived.boardLayout().width * 0.48} height={context.stateGameDerived.boardLayout().width * 0.24} />

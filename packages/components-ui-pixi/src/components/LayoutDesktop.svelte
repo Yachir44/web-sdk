@@ -50,7 +50,7 @@ import { Container, Rectangle, Graphics, anchorToPivot } from "pixi-svelte";
 			{@render props.buttonMenu({ anchor: 0.5 })}
 		</Container>
 
-		<Container y={DESKTOP_BASE_SIZE * 0.5} x={220 + 150} scale={0.8}>
+		<Container y={DESKTOP_BASE_SIZE * 0.5} x={290} scale={0.8}>
 			{@render props.buttonBuyBonus({ anchor: 0.5 })}
 		</Container>
 <Container y={DESKTOP_BASE_SIZE * 0.5 - 110} x={1449} scale={0.55}>
