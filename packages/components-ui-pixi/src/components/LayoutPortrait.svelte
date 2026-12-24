@@ -77,44 +77,45 @@
 <MainContainer standard alignVertical="bottom">
 	<!-- drawer container -->
 	<Container y={drawerTween.current}>
+<Container x={context.stateLayoutDerived.mainLayoutStandard().width / 2} y={context.stateLayoutDerived.mainLayoutStandard().height - 330}><Rectangle anchor={0.5} width={context.stateLayoutDerived.mainLayoutStandard().width} height={260} backgroundColor={0x0b0618} backgroundAlpha={0.9} /></Container>
 		<Container
 			x={context.stateLayoutDerived.mainLayoutStandard().width * 0.5 - 440}
-			y={context.stateLayoutDerived.mainLayoutStandard().height - 400}
+			y={context.stateLayoutDerived.mainLayoutStandard().height - 260}
 		>
 			{@render props.buttonMenu({ anchor: 0.5 })}
 		</Container>
 
 		<Container
-			x={context.stateLayoutDerived.mainLayoutStandard().width * 0.5 + 440}
-			y={context.stateLayoutDerived.mainLayoutStandard().height - 400}
+x={context.stateLayoutDerived.mainLayoutStandard().width / 2 - 440}
+			y={context.stateLayoutDerived.mainLayoutStandard().height - 375}
 		>
 			{@render props.buttonBuyBonus({ anchor: 0.5 })}
 		</Container>
 
 		<Container
 			x={context.stateLayoutDerived.mainLayoutStandard().width * 0.5}
-			y={context.stateLayoutDerived.mainLayoutStandard().height - 400}
+			y={context.stateLayoutDerived.mainLayoutStandard().height - 370}
 		>
-			{@render props.buttonBet({ anchor: 0.5 })}
+{@render props.buttonBet({ anchor: 0.5 })}
 		</Container>
 
 		<Container
-			x={context.stateLayoutDerived.mainLayoutStandard().width * 0.5 - 180}
-			y={context.stateLayoutDerived.mainLayoutStandard().height - 400}
+x={context.stateLayoutDerived.mainLayoutStandard().width / 2 + 440}
+			y={context.stateLayoutDerived.mainLayoutStandard().height - 280}
 		>
 			{@render props.buttonAutoSpin({ anchor: 0.5 })}
 		</Container>
 
 		<Container
-			x={context.stateLayoutDerived.mainLayoutStandard().width * 0.5 + 180}
-			y={context.stateLayoutDerived.mainLayoutStandard().height - 400}
+x={context.stateLayoutDerived.mainLayoutStandard().width / 2 + 440}
+			y={context.stateLayoutDerived.mainLayoutStandard().height - 380}
 		>
 			{@render props.buttonTurbo({ anchor: 0.5 })}
 		</Container>
 
 		<Container
-			x={context.stateLayoutDerived.mainLayoutStandard().width * 0.5}
-			y={context.stateLayoutDerived.mainLayoutStandard().height - 270}
+x={context.stateLayoutDerived.mainLayoutStandard().width / 2 - 200}
+			y={context.stateLayoutDerived.mainLayoutStandard().height - 300}
 		>
 			{@render props.amountBalance({ stacked: true })}
 		</Container>
@@ -140,22 +141,22 @@
 		</Container>
 	{:else}
 		<Container
-			x={context.stateLayoutDerived.mainLayoutStandard().width * 0.5}
-			y={context.stateLayoutDerived.mainLayoutStandard().height - 130}
+x={context.stateLayoutDerived.mainLayoutStandard().width / 2 + 200}
+			y={context.stateLayoutDerived.mainLayoutStandard().height - 300}
 		>
 			{@render props.amountBet({ stacked: true })}
 		</Container>
 
 		<Container
-			x={context.stateLayoutDerived.mainLayoutStandard().width * 0.5 - 390}
-			y={context.stateLayoutDerived.mainLayoutStandard().height - 85}
+x={context.stateLayoutDerived.mainLayoutStandard().width / 2 - 150}
+y={context.stateLayoutDerived.mainLayoutStandard().height - 370}
 		>
 			{@render props.buttonDecrease({ anchor: 0.5 })}
 		</Container>
 
 		<Container
-			x={context.stateLayoutDerived.mainLayoutStandard().width * 0.5 + 390}
-			y={context.stateLayoutDerived.mainLayoutStandard().height - 85}
+			x={context.stateLayoutDerived.mainLayoutStandard().width * 0.5 + 150}
+			y={context.stateLayoutDerived.mainLayoutStandard().height - 370}
 		>
 			{@render props.buttonIncrease({ anchor: 0.5 })}
 		</Container>

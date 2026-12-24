@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { ButtonProps } from 'components-pixi';
+	import { Graphics, Container } from 'pixi-svelte'; import { Button, type ButtonProps } from 'components-pixi';
 	import { stateBet, stateBetDerived, stateConfig } from 'state-shared';
 
 	import UiButton from './UiButton.svelte';
@@ -25,4 +25,10 @@
 	};
 </script>
 
-<UiButton {...props} {sizes} {onpress} {disabled} icon="decrease" />
+<Button {...props} {sizes} {onpress} {disabled}>
+{#snippet children({ center, hovered })}
+<Container {...center}>
+<Graphics draw={(g) => { const col = disabled ? 0x666666 : 0xffffff; g.clear(); g.circle(0, 0, 40).fill({ color: 0x0b0618, alpha: 0.95 }); g.circle(0, 0, 40).stroke({ width: 4, color: hovered ? 0xfff0a0 : 0xf5c542 }); g.rect(-18, -4, 36, 8).fill({ color: col }); }} />
+</Container>
+{/snippet}
+</Button>
