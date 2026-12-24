@@ -2,11 +2,11 @@
 	import { stateUi } from 'state-shared';
 	import { BLACK } from 'constants-shared/colors';
 	import { MainContainer } from 'components-layout';
-	import { Container, Rectangle, anchorToPivot } from 'pixi-svelte';
+import { Container, Rectangle, Graphics, anchorToPivot } from "pixi-svelte";
 
-	import { LANDSCAPE_BASE_SIZE, LANDSCAPE_BACKGROUND_WIDTH_LIST } from '../constants';
-	import type { LayoutUiProps } from '../types';
+	import { DESKTOP_BASE_SIZE, DESKTOP_BACKGROUND_WIDTH_LIST } from '../constants';
 	import { getContext } from '../context';
+	import type { LayoutUiProps } from '../types';
 
 	const props: LayoutUiProps = $props();
 	const context = getContext();
@@ -23,65 +23,51 @@
 <MainContainer standard alignVertical="bottom">
 	<Container
 		x={context.stateLayoutDerived.mainLayoutStandard().width * 0.5}
-		y={context.stateLayoutDerived.mainLayoutStandard().height - LANDSCAPE_BASE_SIZE - 40}
+		y={context.stateLayoutDerived.mainLayoutStandard().height - DESKTOP_BASE_SIZE - 10}
 		pivot={anchorToPivot({
 			anchor: { x: 0.5, y: 0 },
 			sizes: {
-				height: LANDSCAPE_BASE_SIZE,
-				width: LANDSCAPE_BACKGROUND_WIDTH_LIST.reduce((sum, width) => sum + width, 0),
+				height: DESKTOP_BASE_SIZE,
+				width: DESKTOP_BACKGROUND_WIDTH_LIST.reduce((sum, width) => sum + width, 0),
 			},
 		})}
 	>
-		<Container y={LANDSCAPE_BASE_SIZE * 0.5 - 90} x={85 + 20} scale={0.8}>
-			{@render props.buttonMenu({ anchor: 0.5 })}
-		</Container>
-
-		<Container y={LANDSCAPE_BASE_SIZE * 0.5 - 90} x={220 + 20} scale={0.8}>
-			{@render props.buttonBuyBonus({ anchor: 0.5 })}
-		</Container>
-
-		<Container y={LANDSCAPE_BASE_SIZE * 0.5} x={420} scale={0.8}>
+<Rectangle x={900 - 520} y={DESKTOP_BASE_SIZE * 0.5 - 55} width={1000} height={110} backgroundColor={0x0b0618} alpha={0.9} />
+<Rectangle x={1510 - 40} y={DESKTOP_BASE_SIZE * 0.5 - 55} width={80} height={110} backgroundColor={0x0b0618} alpha={0.9} />
+<Container x={1430} y={DESKTOP_BASE_SIZE * 0.5 - 75} rotation={0.5}><Rectangle anchor={0.5} width={70} height={140} borderRadius={35} backgroundColor={0x0b0618} backgroundAlpha={0.9} /></Container>
+<Container y={DESKTOP_BASE_SIZE * 0.5 - 40} x={620} scale={0.8}>
 			{@render props.amountBalance({ stacked: true })}
 		</Container>
 
-		<Container y={LANDSCAPE_BASE_SIZE * 0.5} x={910} scale={0.8}>
+<Container y={DESKTOP_BASE_SIZE * 0.5 - 40} x={900} scale={0.8}>
 			{@render props.amountWin({ stacked: true })}
 		</Container>
-
-		<Container y={LANDSCAPE_BASE_SIZE * 0.5} x={1400} scale={0.8}>
+<Container y={DESKTOP_BASE_SIZE * 0.5 - 40} x={1230} scale={0.8}>
 			{@render props.amountBet({ stacked: true })}
 		</Container>
 
-		<Container y={LANDSCAPE_BASE_SIZE * 0.5 - 90} x={1580} scale={0.8}>
-			{@render props.buttonDecrease({ anchor: 0.5 })}
+<Container y={DESKTOP_BASE_SIZE * 0.5 - 5} x={435} scale={0.8}>
+			{@render props.buttonMenu({ anchor: 0.5 })}
 		</Container>
 
-		<Container y={LANDSCAPE_BASE_SIZE * 0.5 - 90} x={1715} scale={0.8}>
-			{@render props.buttonIncrease({ anchor: 0.5 })}
+		<Container y={DESKTOP_BASE_SIZE * 0.5} x={290} scale={0.8}>
+			{@render props.buttonBuyBonus({ anchor: 0.5 })}
 		</Container>
-	</Container>
-
-	<Container
-		x={context.stateLayoutDerived.mainLayoutStandard().width - 60}
-		y={context.stateLayoutDerived.mainLayoutStandard().height * 0.5}
-		pivot={anchorToPivot({
-			anchor: { x: 1, y: 0.5 },
-			sizes: {
-				height: LANDSCAPE_BASE_SIZE,
-				width: LANDSCAPE_BASE_SIZE,
-			},
-		})}
-	>
-		<Container x={LANDSCAPE_BASE_SIZE * 0.5} y={LANDSCAPE_BASE_SIZE * 0.5 - 140} scale={0.8}>
+<Container y={DESKTOP_BASE_SIZE * 0.5 - 110} x={1449} scale={0.55}>
 			{@render props.buttonAutoSpin({ anchor: 0.5 })}
 		</Container>
 
-		<Container x={LANDSCAPE_BASE_SIZE * 0.5} y={LANDSCAPE_BASE_SIZE * 0.5} scale={0.8}>
+<Container y={DESKTOP_BASE_SIZE * 0.5} x={1380} scale={1.2}>
 			{@render props.buttonBet({ anchor: 0.5 })}
 		</Container>
 
-		<Container x={LANDSCAPE_BASE_SIZE * 0.5} y={LANDSCAPE_BASE_SIZE * 0.5 + 140} scale={0.8}>
-			{@render props.buttonTurbo({ anchor: 0.5 })}
+
+<Container y={DESKTOP_BASE_SIZE * 0.5 + 28} x={1510} scale={0.8}>
+			{@render props.buttonDecrease({ anchor: 0.5 })}
+		</Container>
+
+<Container y={DESKTOP_BASE_SIZE * 0.5 - 28} x={1510} scale={0.8}>
+			{@render props.buttonIncrease({ anchor: 0.5 })}
 		</Container>
 	</Container>
 </MainContainer>
@@ -102,26 +88,29 @@
 
 	<MainContainer standard alignVertical="bottom">
 		<Container
-			x={165}
-			y={context.stateLayoutDerived.mainLayoutStandard().height - LANDSCAPE_BASE_SIZE - 130}
+x={500}
+y={context.stateLayoutDerived.mainLayoutStandard().height - DESKTOP_BASE_SIZE - 150}
 		>
-			<Container scale={0.8} y={LANDSCAPE_BASE_SIZE * 0.5 - 150 - 170 * 3}>
+<Rectangle x={-142} y={-470} width={300} height={560} borderRadius={20} backgroundColor={0x0b0618} backgroundAlpha={0.95} />
+<Graphics draw={(g) => { g.poly([-12, 90, 28, 90, 8, 120]).fill({ color: 0x0b0618, alpha: 0.95 }); }} />
+<Container scale={0.8} y={DESKTOP_BASE_SIZE * 0.5 - 130 - 90 * 4}>{@render props.buttonTurbo({ anchor: 0.5 })}</Container>
+<Container scale={0.8} y={DESKTOP_BASE_SIZE * 0.5 - 130 - 90 * 3}>
 				{@render props.buttonPayTable({ anchor: 0.5 })}
 			</Container>
 
-			<Container scale={0.8} y={LANDSCAPE_BASE_SIZE * 0.5 - 150 - 170 * 2}>
+<Container scale={0.8} y={DESKTOP_BASE_SIZE * 0.5 - 130 - 90 * 2}>
 				{@render props.buttonGameRules({ anchor: 0.5 })}
 			</Container>
 
-			<Container scale={0.8} y={LANDSCAPE_BASE_SIZE * 0.5 - 150 - 170 * 1}>
+<Container scale={0.8} y={DESKTOP_BASE_SIZE * 0.5 - 130 - 90 * 1}>
 				{@render props.buttonSettings({ anchor: 0.5 })}
 			</Container>
 
-			<Container scale={0.8} y={LANDSCAPE_BASE_SIZE * 0.5 - 150}>
+<Container scale={0.8} y={DESKTOP_BASE_SIZE * 0.5 - 130}>
 				{@render props.buttonSoundSwitch({ anchor: 0.5 })}
 			</Container>
 
-			<Container scale={0.8} y={LANDSCAPE_BASE_SIZE * 0.5}>
+<Container scale={0.8} y={DESKTOP_BASE_SIZE * 0.5 - 40}>
 				{@render props.buttonMenuClose({ anchor: 0.5 })}
 			</Container>
 		</Container>
