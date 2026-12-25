@@ -57,16 +57,16 @@ import { Container, Rectangle, Graphics, anchorToPivot } from "pixi-svelte";
 			{@render props.buttonAutoSpin({ anchor: 0.5 })}
 		</Container>
 
-<Container y={DESKTOP_BASE_SIZE * 0.5} x={1380} scale={1.2}>
+<Container y={DESKTOP_BASE_SIZE * 0.5} x={1380} scale={0.9}>
 			{@render props.buttonBet({ anchor: 0.5 })}
 		</Container>
 
 
-<Container y={DESKTOP_BASE_SIZE * 0.5 + 28} x={1510} scale={0.8}>
+<Container y={DESKTOP_BASE_SIZE * 0.5 + 30} x={1510} scale={0.5}>
 			{@render props.buttonDecrease({ anchor: 0.5 })}
 		</Container>
 
-<Container y={DESKTOP_BASE_SIZE * 0.5 - 28} x={1510} scale={0.8}>
+<Container y={DESKTOP_BASE_SIZE * 0.5 - 30} x={1510} scale={0.5}>
 			{@render props.buttonIncrease({ anchor: 0.5 })}
 		</Container>
 	</Container>
