@@ -229,9 +229,9 @@ const DEFAULT_GAME_RULE_META = {
 		{
 			containers: [
 				{
-					title: '',
-					text: 'The normal mode of this game has a theoretical expected return of 97.0%.\n\nThe player also has the option to select an ANTE BET mode. This costs 1.25x the underlying bet. The ANTE BET mode has a theoretical expected return of 97.0%. The ANTE BET doubles the chance of FREE SPINS.\n\nThe player also has the option to buy FREE SPINS. This costs 100x the underlying bet. The FREE SPINS buy mode has a theoretical expected return of 97.0%. \n\nThe player has the option to buy a SUPER SPIN. This costs 25x the underlying bet. The SUPER SPIN buy mode has a theoretical expected return of 97.0%. In SUPER SPIN one spin is initially awarded. On each spin stacked Wild Symbols are on Reel Strips\n\n The maximum win in each Bet Mode is 5000x the underlining bet.',
-					image: 'https://staging-1-0.twist-game.app/_app/immutable/assets/rtp97.d2febd7d.svg',
+title: '',
+text: 'The normal mode has a theoretical expected return of 96.5%. ANTE mode costs 3x the bet and gives 10x the chance of triggering the BONUS. BONUS can be bought for 100x the bet: 3 or more FREE SPINS symbols start it and the Wilds are sticky and reach up to 1000x. MAX OR NOTHING costs 1000x the bet per spin: about a 0.965 percent chance to win 100000x the bet, otherwise nothing. The maximum win in every mode is 100000x the bet.',
+image: '',
 					imagePosition: 'top',
 					row: 0,
 					column: 0,
@@ -245,7 +245,7 @@ const DEFAULT_GAME_RULE_META = {
 			containers: [
 				{
 					title: '',
-					text: 'Malfunction voids all pays and plays. A consistent internet connection is required. In the event of a disconnection, reload the game to finish any uncompleted bets. The theoretical expected return is calculated over many spins. Movement of reels are not representative of any physical device, and is for illustrative purposes only. TM and \u00a9 2023 Twist Gaming.',
+text: 'Malfunction voids all pays and plays. A consistent internet connection is required. In the event of a disconnection, reload the game to finish any uncompleted bets. The theoretical expected return is calculated over many spins. Movement of reels is not representative of any physical device, and is for illustrative purposes only. Neon Outlaw.',
 					image: '',
 					row: 0,
 					column: 0,
