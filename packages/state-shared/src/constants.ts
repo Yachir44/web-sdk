@@ -127,7 +127,7 @@ image: '/assets/sprites/symbolsStatic/W.png',
 				{
 					title: '',
 text: '5       | 50x\n4       | 20x\n3       | 10x\n',
-image: '/assets/sprites/symbolsStatic/H1.png',				image: 'https://staging-1-0.twist-game.app/_app/immutable/assets/wild.ac78fbf6.png',
+image: '/assets/sprites/symbolsStatic/H1.png',
 					imagePosition: 'left',
 					row: 0,
 					column: 1,
@@ -135,7 +135,7 @@ image: '/assets/sprites/symbolsStatic/H1.png',				image: 'https://staging-1-0.tw
 				{
 					title: '',
 text: '5       | 15x\n4       | 5x\n3       | 3x\n',
-image: '/assets/sprites/symbolsStatic/H2.png',				image: 'https://staging-1-0.twist-game.app/_app/immutable/assets/wild.ac78fbf6.png',
+image: '/assets/sprites/symbolsStatic/H2.png',
 					imagePosition: 'left',
 					row: 0,
 					column: 2,
@@ -151,7 +151,7 @@ image: '/assets/sprites/symbolsStatic/H3.png',
 				{
 					title: '',
 text: '5       | 8x\n4       | 2x\n3       | 1x\n',
-image: '/assets/sprites/symbolsStatic/H4.png',				image: 'https://staging-1-0.twist-game.app/_app/immutable/assets/wild.ac78fbf6.png',
+image: '/assets/sprites/symbolsStatic/H4.png',
 					imagePosition: 'left',
 					row: 1,
 					column: 1,
@@ -159,7 +159,7 @@ image: '/assets/sprites/symbolsStatic/H4.png',				image: 'https://staging-1-0.tw
 				{
 					title: '',
 text: '5       | 6x\n4       | 1.5x\n3       | 0.8x\n',
-image: '/assets/sprites/symbolsStatic/H5.png',				image: 'https://staging-1-0.twist-game.app/_app/immutable/assets/wild.ac78fbf6.png',
+image: '/assets/sprites/symbolsStatic/H5.png',
 					imagePosition: 'left',
 					row: 3,
 					column: 0,
@@ -167,7 +167,7 @@ image: '/assets/sprites/symbolsStatic/H5.png',				image: 'https://staging-1-0.tw
 				{
 					title: '',
 text: '5       | 5x\n4       | 1x\n3       | 0.5x\n',
-image: '/assets/sprites/symbolsStatic/L1.png',				image: 'https://staging-1-0.twist-game.app/_app/immutable/assets/wild.ac78fbf6.png',
+image: '/assets/sprites/symbolsStatic/L1.png',
 					imagePosition: 'left',
 					row: 3,
 					column: 1,
@@ -175,7 +175,7 @@ image: '/assets/sprites/symbolsStatic/L1.png',				image: 'https://staging-1-0.tw
 				{
 					title: '',
 text: '5       | 3x\n4       | 0.7x\n3       | 0.3x\n',
-image: '/assets/sprites/symbolsStatic/L2.png',				image: 'https://staging-1-0.twist-game.app/_app/immutable/assets/wild.ac78fbf6.png',
+image: '/assets/sprites/symbolsStatic/L2.png',
 					imagePosition: 'left',
 					row: 3,
 					column: 2,
@@ -183,7 +183,7 @@ image: '/assets/sprites/symbolsStatic/L2.png',				image: 'https://staging-1-0.tw
 				{
 					title: '',
 text: '5       | 3x\n4       | 0.7x\n3       | 0.3x\n',
-image: '/assets/sprites/symbolsStatic/L3.png',				image: 'https://staging-1-0.twist-game.app/_app/immutable/assets/wild.ac78fbf6.png',
+image: '/assets/sprites/symbolsStatic/L3.png',
 					imagePosition: 'left',
 					row: 4,
 					column: 0,
@@ -191,7 +191,7 @@ image: '/assets/sprites/symbolsStatic/L3.png',				image: 'https://staging-1-0.tw
 				{
 					title: '',
 text: '5       | 2x\n4       | 0.5x\n3       | 0.2x\n',
-image: '/assets/sprites/symbolsStatic/L4.png',				image: 'https://staging-1-0.twist-game.app/_app/immutable/assets/wild.ac78fbf6.png',
+image: '/assets/sprites/symbolsStatic/L4.png',
 					imagePosition: 'left',
 					row: 4,
 					column: 1,
@@ -213,8 +213,8 @@ image: '/assets/sprites/symbolsStatic/L5.png',
 			containers: [
 				{
 					title: '',
-					text: 'All symbols pay from left to right. Starting from the left most reel. Only symbols on adjacent reels will be a valid win way. This does not apply to Scatter. ',
-					image: 'https://staging-1-0.twist-game.app/_app/immutable/assets/winWays.be45a8a4.png',
+text: 'All symbols pay from left to right, starting from the leftmost reel. A win needs the same symbol on at least 3 adjacent reels, with extra pay for 4 or 5. This does not apply to the Scatter.',
+image: '',
 					imagePosition: 'top',
 					row: 0,
 					column: 0,
