@@ -1,1 +1,6 @@
 apps/lines/build.zip
+node_modules
+.turbo/
+.svelte-kit/
+apps/lines/build/
+packages/pixi-svelte/dist/
