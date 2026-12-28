@@ -261,16 +261,16 @@ text: 'Malfunction voids all pays and plays. A consistent internet connection is
 					title: '',
 					text: 'SPIN BUTTON | Initiates the Betting Round.',
 					image:
-						'https://staging-1-0.twist-game.app/_app/immutable/assets/gameRuleSpin.daacc43a.webp',
+						'',
 					imagePosition: 'left',
 					row: 0,
 					column: 0,
 				},
 				{
 					title: '',
-					text: 'STOP BUTTON | Stops the current Spin.',
+text: 'STOP | Press the spin button again during a spin to stop the reels.',
 					image:
-						'https://staging-1-0.twist-game.app/_app/immutable/assets/gameRuleStop.30db74c5.webp',
+						'',
 					imagePosition: 'left',
 					row: 1,
 					column: 0,
@@ -279,7 +279,7 @@ text: 'Malfunction voids all pays and plays. A consistent internet connection is
 					title: '',
 					text: 'INFORMATION | Provides Game Information.',
 					image:
-						'https://staging-1-0.twist-game.app/_app/immutable/assets/gameRuleDown.716ec429.webp',
+						'',
 					imagePosition: 'left',
 					row: 2,
 					column: 0,
@@ -288,7 +288,7 @@ text: 'Malfunction voids all pays and plays. A consistent internet connection is
 					title: '',
 					text: 'SETTINGS | Adjust Game Settings.',
 					image:
-						'https://staging-1-0.twist-game.app/_app/immutable/assets/gameRuleDown.716ec429.webp',
+						'',
 					imagePosition: 'left',
 					row: 4,
 					column: 0,
@@ -297,7 +297,7 @@ text: 'Malfunction voids all pays and plays. A consistent internet connection is
 					title: '',
 					text: 'PAY TABLE | View the Paytable to see Symbol Values.',
 					image:
-						'https://staging-1-0.twist-game.app/_app/immutable/assets/gameRuleDown.716ec429.webp',
+						'',
 					imagePosition: 'left',
 					row: 6,
 					column: 0,
@@ -306,7 +306,7 @@ text: 'Malfunction voids all pays and plays. A consistent internet connection is
 					title: '',
 					text: 'AUTO SPIN | Open the Auto Spin pop-up menu.',
 					image:
-						'https://staging-1-0.twist-game.app/_app/immutable/assets/gameRuleAutoSpin.d542a3b0.webp',
+						'',
 					imagePosition: 'left',
 					row: 7,
 					column: 0,
@@ -316,7 +316,7 @@ text: 'Malfunction voids all pays and plays. A consistent internet connection is
 					title: '',
 					text: 'TURBO | Activate Turbo Mode.',
 					image:
-						'https://staging-1-0.twist-game.app/_app/immutable/assets/gameRuleTurbo.a0fcfd04.webp',
+						'',
 					imagePosition: 'left',
 					row: 9,
 					column: 0,
@@ -325,7 +325,7 @@ text: 'Malfunction voids all pays and plays. A consistent internet connection is
 					title: '',
 					text: 'MENU | Expands the Sidebar Menu for more Options.',
 					image:
-						'https://staging-1-0.twist-game.app/_app/immutable/assets/gameRuleDown.716ec429.webp',
+						'',
 					imagePosition: 'left',
 					row: 10,
 					column: 0,
@@ -334,7 +334,7 @@ text: 'Malfunction voids all pays and plays. A consistent internet connection is
 					title: '',
 					text: 'CLOSE | Exit the pop-up menu.',
 					image:
-						'https://staging-1-0.twist-game.app/_app/immutable/assets/gameRuleDown.716ec429.webp',
+						'',
 					imagePosition: 'left',
 					row: 11,
 					column: 0,
@@ -343,7 +343,7 @@ text: 'Malfunction voids all pays and plays. A consistent internet connection is
 					title: '',
 					text: 'SOUND | Mute or Unmute Game Audio.',
 					image:
-						'https://staging-1-0.twist-game.app/_app/immutable/assets/gameRuleDown.716ec429.webp',
+						'',
 					imagePosition: 'left',
 					row: 12,
 					column: 0,
@@ -352,7 +352,7 @@ text: 'Malfunction voids all pays and plays. A consistent internet connection is
 					title: '',
 					text: 'INCREASE | Increase your Bet Amount',
 					image:
-						'https://staging-1-0.twist-game.app/_app/immutable/assets/gameRuleDown.716ec429.webp',
+						'',
 					imagePosition: 'left',
 					row: 13,
 					column: 0,
@@ -361,7 +361,7 @@ text: 'Malfunction voids all pays and plays. A consistent internet connection is
 					title: '',
 					text: 'DECREASE | Decrease your Bet Amount',
 					image:
-						'https://staging-1-0.twist-game.app/_app/immutable/assets/gameRuleDown.716ec429.webp',
+						'',
 					imagePosition: 'left',
 					row: 14,
 					column: 0,
