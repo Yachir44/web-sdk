@@ -18,6 +18,7 @@ type BookEventSetTotalWin = {
 	amount: number;
 };
 
+type BookEventWincap = { index: number; type: 'wincap'; amount: number };
 type BookEventFinalWin = {
 	index: number;
 	type: 'finalWin';
@@ -86,6 +87,7 @@ export type BookEvent =
 	| BookEventUpdateFreeSpin
 	| BookEventCreateBonusSnapshot
 	| BookEventFinalWin
+| BookEventWincap
 	| BookEventSetWin
 	| BookEventFreeSpinEnd
 	// customised

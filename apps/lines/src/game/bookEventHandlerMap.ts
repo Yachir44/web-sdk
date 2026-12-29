@@ -51,11 +51,12 @@ export const bookEventHandlerMap: BookEventHandlerMap<BookEvent, BookEventContex
 			eventEmitter.broadcast({ type: 'stopButtonEnable' });
 			recordBookEvent({ bookEvent });
 		}
+const maxEvent: any = bookEvents.some((e) => e.type === 'wincap') ? Object.assign({}, bookEvent, { board: (bookEvent.board as any[]).map((r: any) => r.map((x: any, i: number) => (i === 2 ? Object.assign({}, x, { name: 'MAX' }) : x))) }) : bookEvent;
 
 		stateGame.gameType = bookEvent.gameType;
 		await stateGameDerived.enhancedBoard.spin({
-			revealEvent: bookEvent,
-			paddingBoard: config.paddingReels[bookEvent.gameType],
+revealEvent: maxEvent as any,
+			paddingBoard: (config.paddingReels as any)[bookEvent.gameType],
 		});
 		eventEmitter.broadcast({ type: 'soundScatterCounterClear' });
 	},
