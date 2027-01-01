@@ -126,6 +126,10 @@ bgPortrait: { type: 'sprite', src: new URL('../../assets/sprites/bg/portrait.png
 bgWide: { type: 'sprite', src: new URL('../../assets/sprites/bg/wide.png', import.meta.url).href, preload: true },
 bgLogo: { type: 'sprite', src: new URL('../../assets/sprites/bg/logo.png', import.meta.url).href, preload: true },
 rustbolt: { type: 'sprite', src: new URL('../../assets/sprites/uiSlotsAssetsBespoke/rustbolt.png', import.meta.url).href, preload: true },
+		win_big: { type: 'sprite', src: new URL('../../assets/sprites/winBanners/big.png', import.meta.url).href, preload: true },
+		win_mega: { type: 'sprite', src: new URL('../../assets/sprites/winBanners/mega.png', import.meta.url).href, preload: true },
+		win_epic: { type: 'sprite', src: new URL('../../assets/sprites/winBanners/epic.png', import.meta.url).href, preload: true },
+		win_max: { type: 'sprite', src: new URL('../../assets/sprites/winBanners/max.png', import.meta.url).href, preload: true },
 	payFrame: {
 		type: 'sprite',
 		src: new URL('../../assets/sprites/payFrame/payFrame.png', import.meta.url).href,
