@@ -8,7 +8,7 @@
 </script>
 
 <script lang="ts">
-	import { Container } from 'pixi-svelte';
+import { Container, Sprite } from 'pixi-svelte';
 	import { FadeContainer, WinCountUpProvider, ResponsiveBitmapText } from 'components-pixi';
 	import { waitForResolve, waitForTimeout } from 'utils-shared/wait';
 	import { bookEventAmountToCurrencyString } from 'utils-shared/amount';
@@ -64,6 +64,8 @@
 						y={context.stateGameDerived.boardLayout().y}
 					>
 						{#if winLevelData?.animation}
+							{@const bannerKey = winLevelData.alias === 'max' ? 'win_max' : winLevelData.alias === 'epic' ? 'win_epic' : winLevelData.alias === 'big' ? 'win_big' : 'win_mega'}
+							<Sprite key={bannerKey} anchor={0.5} y={-SYMBOL_SIZE * 2.4} width={SYMBOL_SIZE * 6} height={SYMBOL_SIZE * 6} />
 							<WinAnimation animationMap={winLevelData.animation}>
 								<ResponsiveBitmapText
 									anchor={0.5}
