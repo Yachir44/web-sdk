@@ -65,21 +65,19 @@ import { Container, Sprite } from 'pixi-svelte';
 					>
 						{#if winLevelData?.animation}
 							{@const bannerKey = winLevelData.alias === 'max' ? 'win_max' : winLevelData.alias === 'epic' ? 'win_epic' : winLevelData.alias === 'big' ? 'win_big' : 'win_mega'}
-							<Sprite key={bannerKey} anchor={0.5} y={-SYMBOL_SIZE * 2.4} width={SYMBOL_SIZE * 6} height={SYMBOL_SIZE * 6} />
-							<WinAnimation animationMap={winLevelData.animation}>
+							<Sprite key={bannerKey} anchor={0.5} y={-SYMBOL_SIZE * 1.5} width={SYMBOL_SIZE * 4.5} height={SYMBOL_SIZE * (bannerKey === 'win_epic' || bannerKey === 'win_max' ? 3 : 2.25)} />
 								<ResponsiveBitmapText
 									anchor={0.5}
 									maxWidth={2130}
 									text={bookEventAmountToCurrencyString(countUpAmount)}
 									style={{
-										fontFamily: 'gold',
-										fontSize: SYMBOL_SIZE * 3.6,
+										fontFamily: 'silver',
+										fontSize: SYMBOL_SIZE * 0.75,
 										align: 'center',
 										fontWeight: 'bold',
 										letterSpacing: 0,
 									}}
 								/>
-							</WinAnimation>
 						{:else}
 							<ResponsiveBitmapText
 								anchor={0.5}
@@ -87,7 +85,7 @@ import { Container, Sprite } from 'pixi-svelte';
 									context.stateLayoutDerived.mainLayout().scale}
 								text={bookEventAmountToCurrencyString(countUpAmount)}
 								style={{
-									fontFamily: 'gold',
+									fontFamily: 'silver',
 									fontSize: SYMBOL_SIZE,
 									align: 'center',
 									fontWeight: 'bold',
